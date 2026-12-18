@@ -1,0 +1,12 @@
+horizon 1 done
+horizon 3 done
+horizon 7 done
+
+Test-year MAE (ug/m3, lower is better):
+horizon                                    1      3      7
+model                                                     
+Gradient Boosting (anomaly)             8.40  11.77  12.48
+Gradient Boosting (level)               8.02  11.89  12.84
+Gradient Boosting + target-day weather  7.32  10.37  10.90
+Linear Regression + seasonal feature    8.11  11.70  12.71
+Linear Regression + target-day weather  7.70  10.88  11.82

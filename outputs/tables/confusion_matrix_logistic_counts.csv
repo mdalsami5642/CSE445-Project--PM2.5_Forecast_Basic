@@ -1,0 +1,6 @@
+,pred Good,pred Moderate,pred USG,pred Unhealthy,pred Very Unhealthy+
+true Good,803,501,0,0,0
+true Moderate,289,7825,745,70,0
+true USG,0,1420,2518,1098,0
+true Unhealthy,0,126,1179,6615,24
+true Very Unhealthy+,0,0,0,111,36

@@ -1,0 +1,26 @@
+  horizon=1, features=all features: tree depth (reg/clf)=4/4, k (reg/clf)=50/50
+  horizon=1, features=no pollution features: tree depth (reg/clf)=10/8, k (reg/clf)=100/50
+  horizon=3, features=all features: tree depth (reg/clf)=4/15, k (reg/clf)=100/100
+  horizon=3, features=no pollution features: tree depth (reg/clf)=8/4, k (reg/clf)=100/100
+  horizon=7, features=all features: tree depth (reg/clf)=4/4, k (reg/clf)=100/100
+  horizon=7, features=no pollution features: tree depth (reg/clf)=4/10, k (reg/clf)=100/100
+
+=== REGRESSION, all features, test year, MAE (lower is better) ===
+horizon                    1       3       7
+model                                       
+Decision Tree          8.744  13.099  13.713
+Linear Regression      8.187  12.110  13.516
+Persistence            8.582  14.017  16.454
+Seasonal average      12.530  12.529  12.531
+k-Nearest Neighbours   8.479  11.528  13.129
+
+=== CLASSIFICATION, all features, test year, macro-F1 (higher is better) ===
+horizon                   1      3      7
+model                                    
+Decision Tree         0.629  0.434  0.379
+Logistic Regression   0.643  0.471  0.414
+Persistence           0.633  0.473  0.422
+Seasonal average      0.446  0.446  0.446
+k-Nearest Neighbours  0.605  0.463  0.431
+
+Saved table and figures. Done.

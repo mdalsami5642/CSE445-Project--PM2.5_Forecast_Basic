@@ -1,0 +1,9 @@
+Anomaly correlation by lag: {1: np.float64(0.759), 2: np.float64(0.5), 3: np.float64(0.356), 4: np.float64(0.26), 5: np.float64(0.173), 6: np.float64(0.103), 7: np.float64(0.072), 8: np.float64(0.052), 9: np.float64(0.039), 10: np.float64(0.034), 11: np.float64(0.03), 12: np.float64(0.028), 13: np.float64(0.023), 14: np.float64(0.018)}
+   Best baseline  ...  Gradient boosting + target-day weather
+h                 ...                                        
+1           8.58  ...                                    7.32
+3          12.53  ...                                   10.37
+7          12.53  ...                                   10.90
+
+[3 rows x 4 columns]
+Saved 08a, 08b, 08c figures.

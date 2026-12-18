@@ -1,0 +1,6 @@
+model,MAE,RMSE,R2
+Persistence,8.582,11.929,0.832
+Seasonal average,12.53,16.546,0.677
+Linear Regression,8.187,11.217,0.852
+Decision Tree,8.744,12.017,0.83
+k-Nearest Neighbours,8.479,11.589,0.842

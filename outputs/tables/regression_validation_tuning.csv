@@ -1,0 +1,18 @@
+model,setting,value,train_MAE,val_MAE
+Decision Tree,max_depth,2,9.49,12.406
+Decision Tree,max_depth,4,7.644,10.24
+Decision Tree,max_depth,6,7.141,10.257
+Decision Tree,max_depth,8,6.56,10.948
+Decision Tree,max_depth,10,5.825,11.418
+Decision Tree,max_depth,12,4.842,11.959
+Decision Tree,max_depth,15,3.183,12.87
+Decision Tree,max_depth,20,0.987,13.747
+Decision Tree,max_depth,25,0.169,13.631
+k-Nearest Neighbours,k,1,0.0,13.855
+k-Nearest Neighbours,k,3,2.923,12.701
+k-Nearest Neighbours,k,5,3.66,12.356
+k-Nearest Neighbours,k,10,4.544,12.037
+k-Nearest Neighbours,k,25,5.572,11.78
+k-Nearest Neighbours,k,50,6.146,11.692
+k-Nearest Neighbours,k,100,6.618,11.695
+k-Nearest Neighbours,k,200,7.037,11.78

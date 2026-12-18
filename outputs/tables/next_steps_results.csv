@@ -1,0 +1,16 @@
+horizon,model,MAE
+1,Linear Regression + seasonal feature,8.113
+1,Gradient Boosting (level),8.025
+1,Gradient Boosting (anomaly),8.401
+1,Linear Regression + target-day weather,7.704
+1,Gradient Boosting + target-day weather,7.316
+3,Linear Regression + seasonal feature,11.702
+3,Gradient Boosting (level),11.888
+3,Gradient Boosting (anomaly),11.773
+3,Linear Regression + target-day weather,10.878
+3,Gradient Boosting + target-day weather,10.366
+7,Linear Regression + seasonal feature,12.706
+7,Gradient Boosting (level),12.837
+7,Gradient Boosting (anomaly),12.483
+7,Linear Regression + target-day weather,11.817
+7,Gradient Boosting + target-day weather,10.898

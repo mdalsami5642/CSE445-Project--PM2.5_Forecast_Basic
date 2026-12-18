@@ -1,0 +1,55 @@
+Class counts in the training rows:
+target_category
+Good                2328
+Moderate           15832
+USG                 9933
+Unhealthy           9859
+Very Unhealthy+      256
+
+=== Validation year ===
+Persistence      : {'accuracy': 0.74, 'macro_F1': 0.672}
+Seasonal average : {'accuracy': 0.548, 'macro_F1': 0.381}
+Logistic Regression: {'accuracy': 0.726, 'macro_F1': 0.645}
+
+Tuning Decision Tree max_depth (scored by macro-F1, higher is better)...
+  depth= 2  train F1=0.569  validation F1=0.561
+  depth= 4  train F1=0.701  validation F1=0.676
+  depth= 6  train F1=0.721  validation F1=0.622
+  depth= 8  train F1=0.763  validation F1=0.637
+  depth=10  train F1=0.824  validation F1=0.598
+  depth=12  train F1=0.877  validation F1=0.570
+  depth=15  train F1=0.936  validation F1=0.540
+  depth=20  train F1=0.985  validation F1=0.523
+  depth=25  train F1=0.997  validation F1=0.540
+
+Tuning k-NN k...
+  k=  1  train F1=1.000  validation F1=0.497
+  k=  3  train F1=0.912  validation F1=0.510
+  k=  5  train F1=0.869  validation F1=0.515
+  k= 10  train F1=0.815  validation F1=0.519
+  k= 25  train F1=0.754  validation F1=0.544
+  k= 50  train F1=0.718  validation F1=0.546
+  k=100  train F1=0.685  validation F1=0.535
+  k=200  train F1=0.627  validation F1=0.517
+
+Chosen: max_depth = 4,  k = 50
+
+=== TEST year results (1 day ahead) ===
+                        model  accuracy  macro_F1
+                  Persistence     0.754     0.633
+             Seasonal average     0.648     0.446
+          Logistic Regression     0.762     0.643
+                Decision Tree     0.754     0.629
+         k-Nearest Neighbours     0.746     0.605
+Linear Regression -> category     0.762     0.610
+
+Per-class F1 on the test year:
+                        model  Good  Moderate   USG  Unhealthy  Very Unhealthy+
+                  Persistence 0.665     0.824 0.555      0.823            0.299
+             Seasonal average 0.299     0.733 0.457      0.743            0.000
+          Logistic Regression 0.670     0.832 0.531      0.835            0.348
+                Decision Tree 0.639     0.824 0.553      0.830            0.301
+         k-Nearest Neighbours 0.548     0.826 0.531      0.815            0.306
+Linear Regression -> category 0.524     0.829 0.573      0.840            0.287
+
+Saved tables and figures. Done.

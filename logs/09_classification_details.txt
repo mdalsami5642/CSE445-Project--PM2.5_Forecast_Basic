@@ -1,0 +1,45 @@
+               model           class  precision  recall    f1  support
+         Persistence            Good      0.657   0.674 0.665     1304
+         Persistence        Moderate      0.826   0.822 0.824     8929
+         Persistence             USG      0.555   0.555 0.555     5036
+         Persistence       Unhealthy      0.823   0.823 0.823     7944
+         Persistence Very Unhealthy+      0.299   0.299 0.299      147
+         Persistence       macro avg      0.632   0.635 0.633    23360
+         Persistence    weighted avg      0.754   0.754 0.754    23360
+    Seasonal average            Good      0.724   0.189 0.299     1304
+    Seasonal average        Moderate      0.713   0.754 0.733     8929
+    Seasonal average             USG      0.395   0.541 0.457     5036
+    Seasonal average       Unhealthy      0.813   0.685 0.743     7944
+    Seasonal average Very Unhealthy+      0.000   0.000 0.000      147
+    Seasonal average       macro avg      0.529   0.434 0.446    23360
+    Seasonal average    weighted avg      0.675   0.648 0.648    23360
+ Logistic Regression            Good      0.735   0.616 0.670     1304
+ Logistic Regression        Moderate      0.793   0.876 0.832     8929
+ Logistic Regression             USG      0.567   0.500 0.531     5036
+ Logistic Regression       Unhealthy      0.838   0.833 0.835     7944
+ Logistic Regression Very Unhealthy+      0.600   0.245 0.348      147
+ Logistic Regression       macro avg      0.707   0.614 0.643    23360
+ Logistic Regression    weighted avg      0.755   0.762 0.756    23360
+       Decision Tree            Good      0.795   0.534 0.639     1304
+       Decision Tree        Moderate      0.830   0.818 0.824     8929
+       Decision Tree             USG      0.541   0.567 0.553     5036
+       Decision Tree       Unhealthy      0.814   0.846 0.830     7944
+       Decision Tree Very Unhealthy+      0.296   0.306 0.301      147
+       Decision Tree       macro avg      0.655   0.614 0.629    23360
+       Decision Tree    weighted avg      0.757   0.754 0.754    23360
+k-Nearest Neighbours            Good      0.785   0.421 0.548     1304
+k-Nearest Neighbours        Moderate      0.759   0.905 0.826     8929
+k-Nearest Neighbours             USG      0.538   0.523 0.531     5036
+k-Nearest Neighbours       Unhealthy      0.866   0.770 0.815     7944
+k-Nearest Neighbours Very Unhealthy+      0.612   0.204 0.306      147
+k-Nearest Neighbours       macro avg      0.712   0.565 0.605    23360
+k-Nearest Neighbours    weighted avg      0.748   0.746 0.740    23360
+
+Confusion matrix (rows = true, columns = predicted):
+ [[ 803  501    0    0    0]
+ [ 289 7825  745   70    0]
+ [   0 1420 2518 1098    0]
+ [   0  126 1179 6615   24]
+ [   0    0    0  111   36]]
+
+Saved tables and figures. Done.

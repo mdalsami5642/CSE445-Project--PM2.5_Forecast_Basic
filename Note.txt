@@ -1,0 +1,13 @@
+Description
+
+## Dataset Description
+
+This dataset provides hourly air-quality and meteorological observations covering all 64 administrative districts of Bangladesh from 2023 to 2026. It was compiled to support air-quality analysis, AQI assessment, time-series forecasting, and spatiotemporal environmental research across Bangladesh.
+
+The dataset contains air-quality measurements, including PM2.5, PM10, carbon monoxide (CO), nitrogen dioxide NO2, sulphur dioxide SO2, and ozone O3. It also includes meteorological variables such as temperature, relative humidity, dew point, surface pressure, precipitation, cloud cover, wind speed, and wind direction. Geographic coordinates and timestamps are provided to support district-level spatial analysis and hourly temporal investigations.
+
+Air-quality data were obtained from CAMS Global, while meteorological data were sourced from ERA5-Land. The datasets were aligned by district and hourly timestamp to create a unified dataset covering the 64 districts.
+
+The dataset can support research on AQI forecasting, air-pollution patterns, meteorological influences on pollutant concentrations, spatial air-quality variations, and machine-learning-based environmental prediction. It is particularly relevant for developing and evaluating multi-horizon air-quality forecasting and early-warning systems in Bangladesh.
+
+**Keywords:** Air Quality, Bangladesh, AQI, PM2.5, PM10, Meteorological Data, CAMS Global, ERA5-Land, Time-Series Forecasting, Environmental Data Science.

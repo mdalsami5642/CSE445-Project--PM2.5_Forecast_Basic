@@ -1,0 +1,18 @@
+model,setting,value,train_macro_F1,val_macro_F1
+Decision Tree,max_depth,2,0.5686,0.5612
+Decision Tree,max_depth,4,0.7007,0.6762
+Decision Tree,max_depth,6,0.7205,0.6216
+Decision Tree,max_depth,8,0.7625,0.6371
+Decision Tree,max_depth,10,0.8236,0.5984
+Decision Tree,max_depth,12,0.8774,0.5697
+Decision Tree,max_depth,15,0.9362,0.5401
+Decision Tree,max_depth,20,0.985,0.5227
+Decision Tree,max_depth,25,0.9975,0.5402
+k-Nearest Neighbours,k,1,1.0,0.4969
+k-Nearest Neighbours,k,3,0.9124,0.5102
+k-Nearest Neighbours,k,5,0.8693,0.5151
+k-Nearest Neighbours,k,10,0.8147,0.5192
+k-Nearest Neighbours,k,25,0.7536,0.544
+k-Nearest Neighbours,k,50,0.7184,0.546
+k-Nearest Neighbours,k,100,0.6853,0.5351
+k-Nearest Neighbours,k,200,0.6272,0.517

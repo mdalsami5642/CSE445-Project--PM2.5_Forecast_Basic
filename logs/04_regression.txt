@@ -1,0 +1,79 @@
+Rows  train: 38,208  validation: 23,360  test: 23,360
+
+=== Validation year (used only for choosing settings) ===
+Persistence      : {'MAE': 10.111, 'RMSE': np.float64(14.748), 'R2': 0.812}
+Seasonal average : {'MAE': 17.322, 'RMSE': np.float64(24.634), 'R2': 0.477}
+Linear Regression: {'MAE': 10.191, 'RMSE': np.float64(14.998), 'R2': 0.806}
+
+Tuning Decision Tree max_depth...
+  depth= 2  train MAE=  9.49  validation MAE= 12.41
+  depth= 4  train MAE=  7.64  validation MAE= 10.24
+  depth= 6  train MAE=  7.14  validation MAE= 10.26
+  depth= 8  train MAE=  6.56  validation MAE= 10.95
+  depth=10  train MAE=  5.82  validation MAE= 11.42
+  depth=12  train MAE=  4.84  validation MAE= 11.96
+  depth=15  train MAE=  3.18  validation MAE= 12.87
+  depth=20  train MAE=  0.99  validation MAE= 13.75
+  depth=25  train MAE=  0.17  validation MAE= 13.63
+
+Tuning k-NN k (each fit+predict takes a few seconds)...
+  k=  1  train MAE=  0.00  validation MAE= 13.86
+  k=  3  train MAE=  2.92  validation MAE= 12.70
+  k=  5  train MAE=  3.66  validation MAE= 12.36
+  k= 10  train MAE=  4.54  validation MAE= 12.04
+  k= 25  train MAE=  5.57  validation MAE= 11.78
+  k= 50  train MAE=  6.15  validation MAE= 11.69
+  k=100  train MAE=  6.62  validation MAE= 11.69
+  k=200  train MAE=  7.04  validation MAE= 11.78
+
+Chosen: max_depth = 4,  k = 50
+
+=== TEST year results (1 day ahead) ===
+               model    MAE   RMSE    R2
+         Persistence  8.582 11.929 0.832
+    Seasonal average 12.530 16.546 0.677
+   Linear Regression  8.187 11.217 0.852
+       Decision Tree  8.744 12.017 0.830
+k-Nearest Neighbours  8.479 11.589 0.842
+
+Linear regression coefficients (standardised features):
+pm2_5          25.26
+temperature    -3.63
+pm10           -2.35
+no2             1.46
+co             -1.39
+o3              1.35
+longitude      -1.15
+cloud          -1.12
+wind_u          0.92
+pressure        0.86
+season_cos     -0.67
+humidity       -0.64
+so2            -0.47
+season_sin     -0.40
+latitude        0.32
+wind_speed     -0.23
+rain            0.06
+wind_v         -0.04
+
+Tree feature importances:
+pm2_5          0.994
+season_cos     0.004
+pressure       0.002
+temperature    0.000
+humidity       0.000
+rain           0.000
+wind_v         0.000
+cloud          0.000
+wind_u         0.000
+wind_speed     0.000
+latitude       0.000
+no2            0.000
+season_sin     0.000
+longitude      0.000
+so2            0.000
+co             0.000
+pm10           0.000
+o3             0.000
+
+Saved tables and figures. Done.

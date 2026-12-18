@@ -1,0 +1,67 @@
+Daily rows: 84,992
+
+Daily mean PM2.5 summary (ug/m3):
+count    84992.0
+mean        44.0
+std         29.3
+min          1.2
+25%         20.0
+50%         38.9
+75%         61.9
+max        314.9
+
+Cleanest 3 districts:
+   district  pm2_5
+  Bandarban   22.0
+  Rangamati   22.3
+Cox's Bazar   23.8
+Most polluted 3 districts:
+ district  pm2_5
+  Naogaon   56.5
+ Rajshahi   55.5
+Chuadanga   55.4
+
+AQI category shares (% of district-days):
+  Good                               5.9%
+  Moderate                          39.8%
+  Unhealthy for Sensitive Groups    23.1%
+  Unhealthy                         29.9%
+  Very Unhealthy+                    1.3%
+
+Correlation of each variable with TOMORROW's PM2.5:
+pm2_5          0.91
+pm10           0.85
+co             0.79
+season_cos     0.64
+temperature   -0.61
+so2            0.60
+cloud         -0.59
+pressure       0.58
+wind_v        -0.52
+no2            0.47
+o3             0.47
+wind_speed    -0.46
+wind_u         0.46
+humidity      -0.38
+rain          -0.34
+season_sin     0.25
+longitude     -0.23
+latitude       0.19
+
+Correlation between today and h days later:
+  h= 1: r=0.910
+  h= 2: r=0.812
+  h= 3: r=0.756
+  h= 4: r=0.719
+  h= 5: r=0.687
+  h= 6: r=0.660
+  h= 7: r=0.647
+  h= 8: r=0.638
+  h= 9: r=0.630
+  h=10: r=0.627
+  h=11: r=0.624
+  h=12: r=0.621
+  h=13: r=0.616
+  h=14: r=0.609
+
+Saved all EDA figures to outputs/figures/

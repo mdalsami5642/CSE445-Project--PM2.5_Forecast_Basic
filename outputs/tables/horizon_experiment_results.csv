@@ -1,0 +1,61 @@
+task,metric,horizon,features,model,score
+regression,MAE,1,all features,Persistence,8.5817
+regression,MAE,1,all features,Seasonal average,12.5297
+classification,macro_F1,1,all features,Persistence,0.6334
+classification,macro_F1,1,all features,Seasonal average,0.4464
+regression,MAE,1,all features,Linear Regression,8.1866
+regression,MAE,1,all features,Decision Tree,8.744
+regression,MAE,1,all features,k-Nearest Neighbours,8.4787
+classification,macro_F1,1,all features,Logistic Regression,0.6434
+classification,macro_F1,1,all features,Decision Tree,0.6293
+classification,macro_F1,1,all features,k-Nearest Neighbours,0.6052
+regression,MAE,1,no pollution features,Persistence,8.5817
+regression,MAE,1,no pollution features,Seasonal average,12.5297
+classification,macro_F1,1,no pollution features,Persistence,0.6334
+classification,macro_F1,1,no pollution features,Seasonal average,0.4464
+regression,MAE,1,no pollution features,Linear Regression,12.7014
+regression,MAE,1,no pollution features,Decision Tree,13.7267
+regression,MAE,1,no pollution features,k-Nearest Neighbours,10.6749
+classification,macro_F1,1,no pollution features,Logistic Regression,0.4744
+classification,macro_F1,1,no pollution features,Decision Tree,0.4936
+classification,macro_F1,1,no pollution features,k-Nearest Neighbours,0.5009
+regression,MAE,3,all features,Persistence,14.0166
+regression,MAE,3,all features,Seasonal average,12.5291
+classification,macro_F1,3,all features,Persistence,0.4725
+classification,macro_F1,3,all features,Seasonal average,0.4464
+regression,MAE,3,all features,Linear Regression,12.1101
+regression,MAE,3,all features,Decision Tree,13.0988
+regression,MAE,3,all features,k-Nearest Neighbours,11.5282
+classification,macro_F1,3,all features,Logistic Regression,0.4706
+classification,macro_F1,3,all features,Decision Tree,0.434
+classification,macro_F1,3,all features,k-Nearest Neighbours,0.4631
+regression,MAE,3,no pollution features,Persistence,14.0166
+regression,MAE,3,no pollution features,Seasonal average,12.5291
+classification,macro_F1,3,no pollution features,Persistence,0.4725
+classification,macro_F1,3,no pollution features,Seasonal average,0.4464
+regression,MAE,3,no pollution features,Linear Regression,13.2005
+regression,MAE,3,no pollution features,Decision Tree,14.661
+regression,MAE,3,no pollution features,k-Nearest Neighbours,11.9325
+classification,macro_F1,3,no pollution features,Logistic Regression,0.4267
+classification,macro_F1,3,no pollution features,Decision Tree,0.362
+classification,macro_F1,3,no pollution features,k-Nearest Neighbours,0.4469
+regression,MAE,7,all features,Persistence,16.4541
+regression,MAE,7,all features,Seasonal average,12.5309
+classification,macro_F1,7,all features,Persistence,0.4223
+classification,macro_F1,7,all features,Seasonal average,0.4464
+regression,MAE,7,all features,Linear Regression,13.5161
+regression,MAE,7,all features,Decision Tree,13.7132
+regression,MAE,7,all features,k-Nearest Neighbours,13.1285
+classification,macro_F1,7,all features,Logistic Regression,0.4139
+classification,macro_F1,7,all features,Decision Tree,0.3795
+classification,macro_F1,7,all features,k-Nearest Neighbours,0.4314
+regression,MAE,7,no pollution features,Persistence,16.4541
+regression,MAE,7,no pollution features,Seasonal average,12.5309
+classification,macro_F1,7,no pollution features,Persistence,0.4223
+classification,macro_F1,7,no pollution features,Seasonal average,0.4464
+regression,MAE,7,no pollution features,Linear Regression,13.6726
+regression,MAE,7,no pollution features,Decision Tree,13.8935
+regression,MAE,7,no pollution features,k-Nearest Neighbours,13.2377
+classification,macro_F1,7,no pollution features,Logistic Regression,0.422
+classification,macro_F1,7,no pollution features,Decision Tree,0.4255
+classification,macro_F1,7,no pollution features,k-Nearest Neighbours,0.4225

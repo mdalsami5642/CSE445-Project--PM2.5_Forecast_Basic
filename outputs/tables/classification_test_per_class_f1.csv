@@ -1,0 +1,7 @@
+model,Good,Moderate,USG,Unhealthy,Very Unhealthy+
+Persistence,0.6654,0.8241,0.5548,0.8234,0.2993
+Seasonal average,0.2993,0.7328,0.4566,0.7433,0.0
+Logistic Regression,0.6703,0.8324,0.5313,0.8353,0.3478
+Decision Tree,0.6388,0.8236,0.5533,0.8297,0.301
+k-Nearest Neighbours,0.5482,0.8258,0.5308,0.8153,0.3061
+Linear Regression -> category,0.5236,0.829,0.5727,0.8402,0.287
